@@ -1,0 +1,6 @@
+{
+  "name": "Crownline — Chess Analytics & Stockfish Studio",
+  "description": "A chess analytics dashboard and AI gaming studio powered by the genuine Stockfish 19 WASM engine for gameplay, multi-PV position analysis, full game reviews, and tactical training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
